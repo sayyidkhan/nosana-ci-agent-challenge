@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "main": ".mastra/output/index.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:coinmarketcap": "jest src/coinmarketcap",
+    "test:coinmarketcap:manual": "tsx src/coinmarketcap/test.ts",
+    "test:nosana": "jest src/nosana",
     "deploy:agent": "nosana job post --file ./nos_job_def/nosana_mastra.json --market nvidia-3090 --timeout 30",
     "deploy:qwen": "nosana job post --file ./nos_job_def/qwen_nos_jb.json --market nvidia-3090 --timeout 30",
     "dev": "mastra dev",
@@ -34,8 +39,12 @@
   "devDependencies": {
     "@biomejs/biome": "2.0.4",
     "@nosana/cli": "^1.0.52",
+    "@types/jest": "^30.0.0",
     "@types/node": "^24.0.3",
+    "jest": "^30.2.0",
     "mastra": "0.13.2",
+    "ts-jest": "^29.4.4",
+    "tsx": "^4.20.6",
     "typescript": "^5.8.3"
   }
 }
