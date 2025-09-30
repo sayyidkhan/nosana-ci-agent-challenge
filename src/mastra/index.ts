@@ -4,6 +4,7 @@ import { cryptoAgent } from './agents/crypto/crypto-agent';
 import { githubAgent } from './agents/github/github-agent';
 import { weatherAgent } from './agents/weather-agent/weather-agent';
 import { yourAgent } from './agents/your-agent/your-agent';
+import { astrodegenAgent } from './agents/astrodegen/astrodegen-agent';
 
 export const mastra = new Mastra({
   agents: {
@@ -12,6 +13,7 @@ export const mastra = new Mastra({
     github: githubAgent,
     weather: weatherAgent,
     yourAgent: yourAgent,
+    astrodegen: astrodegenAgent,
   },
   server: {
     port: 8080,

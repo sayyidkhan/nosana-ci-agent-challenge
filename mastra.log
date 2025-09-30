@@ -1,0 +1,101 @@
+
+> agent-challenge@1.0.0 dev
+> mastra dev
+
+◐ Preparing development environment...
+✓ Initial bundle complete
+◇ Starting Mastra dev server...
+(node:24116) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ModelName: gpt-oss:20b
+baseURL: https://zbfffep2ofxamrpyqaeevykmy7zhcrpsllmfruyqt8jb.node.k8s.prd.nos.ci/api
+node:events:502
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::8080
+    at Server.setupListenHandle [as _listen2] (node:net:1912:16)
+    at listenInCluster (node:net:1969:12)
+    at Server.listen (node:net:2074:7)
+    at serve (file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:42125:10)
+    at createNodeServer (file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:53356:18)
+    at async file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:53392:1
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1948:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 8080
+}
+
+Node.js v22.12.0
+◐ Bundling...
+◐ Bundling...
+◐ Bundling...
+◐ Bundling...
+◐ Bundling...
+✓ Bundle complete
+◐ [Mastra Dev] - Bundling finished, checking if restart is allowed...
+◐ Bundling...
+◐ [Mastra Dev] - ✅ Restarting server...
+↻ Restarting server...
+◇ Starting Mastra dev server...
+(node:26935) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:events:502
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::8080
+    at Server.setupListenHandle [as _listen2] (node:net:1912:16)
+    at listenInCluster (node:net:1969:12)
+    at Server.listen (node:net:2074:7)
+    at serve (file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:41992:10)
+    at createNodeServer (file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:53223:18)
+    at async file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:53259:1
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1948:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 8080
+}
+
+Node.js v22.12.0
+ModelName: gpt-oss:20b
+baseURL: https://zbfffep2ofxamrpyqaeevykmy7zhcrpsllmfruyqt8jb.node.k8s.prd.nos.ci/api
+✓ Bundle complete
+◐ [Mastra Dev] - Bundling finished, checking if restart is allowed...
+◐ [Mastra Dev] - ✅ Restarting server...
+↻ Restarting server...
+◇ Starting Mastra dev server...
+(node:27777) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ModelName: gpt-oss:20b
+baseURL: https://zbfffep2ofxamrpyqaeevykmy7zhcrpsllmfruyqt8jb.node.k8s.prd.nos.ci/api
+node:events:502
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::8080
+    at Server.setupListenHandle [as _listen2] (node:net:1912:16)
+    at listenInCluster (node:net:1969:12)
+    at Server.listen (node:net:2074:7)
+    at serve (file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:41992:10)
+    at createNodeServer (file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:53223:18)
+    at async file:///Users/nasrulhaqkhan/Documents/sayyid/github/agent-challenge/.mastra/output/index.mjs:53259:1
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1948:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 8080
+}
+
+Node.js v22.12.0
